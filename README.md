@@ -86,6 +86,9 @@ reason — an unanchored `dist/` pattern silently excludes the vendored SDK buil
 output. To refresh the vendored tree after a version bump, run
 `npm install` and commit the result.
 
+Every `resolved` URL in the lockfiles names `registry.npmjs.org`, so a source
+build fetches tarballs from npm itself rather than a regional mirror.
+
 ## Checks
 
 ```sh

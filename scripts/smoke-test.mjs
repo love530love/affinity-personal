@@ -6,7 +6,7 @@ const transport = new StdioClientTransport({
   args: [new URL("./affinity-personal.mjs", import.meta.url).pathname.replace(/^\/(.:)/, "$1")],
   env: { ...process.env, AFFINITY_MCP_URL: process.env.AFFINITY_MCP_URL ?? "http://localhost:6767/sse" },
 });
-const client = new Client({ name: "affinity-personal-smoke-test", version: "0.1.0" }, { capabilities: {} });
+const client = new Client({ name: "affinity-personal-smoke-test", version: "0.1.1" }, { capabilities: {} });
 
 try {
   await client.connect(transport);

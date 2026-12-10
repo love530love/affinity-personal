@@ -1,7 +1,7 @@
 {
   "name": "affinity-personal",
   "displayName": "Affinity Personal",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local-only bridge from Qoder to the MCP server built into your running Affinity desktop app, with connection status, manual reconnect, SDK preamble enforcement, and script-failure normalization.",
   "descriptionZh": "只连接本机 Affinity 桌面内建 MCP 的本地桥接：动态转发上游工具，补充连接状态与重连工具，首次脚本前自动加载 SDK preamble，并把脚本报错归一化为 MCP 错误。",
   "author": {

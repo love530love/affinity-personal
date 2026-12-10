@@ -78,7 +78,7 @@ function unavailable(error) {
 async function connect() {
   if (client) return client;
   const next = new Client(
-    { name: "affinity-personal", version: "0.1.0" },
+    { name: "affinity-personal", version: "0.1.1" },
     { capabilities: {} },
   );
   const transport = new SSEClientTransport(new URL(endpoint));
@@ -133,7 +133,7 @@ async function upstream(action) {
 }
 
 const server = new Server(
-  { name: "affinity-personal", version: "0.1.0" },
+  { name: "affinity-personal", version: "0.1.1" },
   { capabilities: { tools: {}, resources: {}, prompts: {} } },
 );
 
