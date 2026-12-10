@@ -107,3 +107,15 @@ Affinity app.
 Ported from a private Codex plugin of the same name
 (`0.1.0+codex.20260713030048`). See [CHANGELOG.md](CHANGELOG.md) for the exact
 manifest, runtime, and default-endpoint differences introduced by the port.
+
+Two Codex-side companions were deliberately not packaged:
+
+- The editable-poster workflow Skill, because it is written against one private
+  repository's versioned asset folders and its `tools/affinity-mcp/*.mjs` HTML
+  handoff helpers. Those scripts live in that repository, not here, and their
+  behavior was not validated for a general install. The dimension, orientation,
+  and render-verification rules that workflow depend on are kept in
+  `skills/affinity-personal/SKILL.md`.
+- The Codex setup notes, rewritten instead of copied: this plugin has no
+  `config.toml` block and no vendor extension path to point at, so the Windows
+  triage lives in `skills/affinity-personal/references/setup-verification.md`.
