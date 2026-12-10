@@ -1,0 +1,18 @@
+# Python build and test artifacts (root-anchored: vendored node_modules ship dist/)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+/build/
+/dist/
+
+# Node local state (dependencies are vendored on purpose, see README)
+node_modules/.cache/
+npm-debug.log*
+
+# Qoder / editor / OS local state
+.qoder/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

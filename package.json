@@ -1,0 +1,24 @@
+{
+  "name": "affinity-personal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Local-only bridge from an AI agent to the MCP server built into the Affinity desktop app.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/love530love/affinity-personal.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check scripts/affinity-personal.mjs && node --check scripts/smoke-test.mjs && node --check scripts/capability-audit.mjs",
+    "start": "node scripts/affinity-personal.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "audit": "node scripts/capability-audit.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  }
+}

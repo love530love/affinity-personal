@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "affinity-personal": {
+      "command": "${QODER_NODE_RUNTIME}",
+      "args": ["${QODER_PLUGIN_ROOT}/scripts/affinity-personal.mjs"],
+      "env": {
+        "AFFINITY_MCP_URL": "http://localhost:6767/sse",
+        "AFFINITY_CONNECT_TIMEOUT_MS": "8000"
+      }
+    }
+  }
+}
